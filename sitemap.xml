@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://crawlspace.example/</loc></url>
+  <url><loc>https://crawlspace.example/about</loc></url>
+  <url><loc>https://crawlspace.example/games</loc></url>
+  <url><loc>https://crawlspace.example/team</loc></url>
+  <url><loc>https://crawlspace.example/careers</loc></url>
+  <url><loc>https://crawlspace.example/news</loc></url>
+  <url><loc>https://crawlspace.example/contact</loc></url>
+</urlset>
